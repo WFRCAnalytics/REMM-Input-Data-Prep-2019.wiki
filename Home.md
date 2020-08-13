@@ -8,3 +8,5 @@ We can add:
 - Process Specific Documentation
 - Notes on Future Enhancements
 - Dataset Characterizations (issues, oddities, wish lists etc)
+- Links to Resources
+  - [Github stuff like markdown guides](https://github.com/WFRCAnalytics/Resources)
